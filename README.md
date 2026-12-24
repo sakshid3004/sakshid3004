@@ -13,7 +13,7 @@ I'm a Computer Science postgraduate passionate about software development and bu
 ### Technical Skills
 
 - **Languages:** Java, Python, JavaScript
-- **Backend:** Spring Boot, Node.js, Express.js
+- **Backend:** Spring Boot, Node.js
 - **Frontend:** React.js, HTML, CSS
 - **Database:** MySQL, MongoDB
 - **Tools:** Eclipse, VS Code, Git, GitHub, Maven
