@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sakshi Darekar 👋
 
-<!--
-**sakshid3004/sakshid3004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Developer Fresher | M.Sc. Computer Science
 
-Here are some ideas to get you started:
+I'm a Computer Science postgraduate passionate about software development and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 M.Sc. Computer Science graduate (2025)
+- 💻 Interested in Java Development and Backend Engineering
+- 🌱 Currently improving my Core Java and Spring Boot skills
+- 🚀 Project: [Turnly – Smart Queue & Appointment Management Platform](https://github.com/sakshid3004/Turnly)
+- 📍 Pune, Maharashtra, India
+
+### Technical Skills
+
+- **Languages:** Java, Python, JavaScript
+- **Backend:** Spring Boot, Node.js, Express.js
+- **Frontend:** React.js, HTML, CSS
+- **Database:** MySQL, MongoDB
+- **Tools:** Eclipse, VS Code, Git, GitHub, Maven
+
+### Featured Project
+
+**Turnly – Smart Queue & Appointment Management Platform**
+
+A full-stack application for online appointment booking, queue management, and business administration.
+
+[View Project on GitHub](https://github.com/sakshid3004/Turnly)
+
+### Connect with Me
+
+- GitHub: [@sakshid3004](https://github.com/sakshid3004)
